@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#010101" />
+  <title>Sahil Bhatti — @muhammadsahil5834 | TikTok Creator</title>
+  <meta name="description" content="Official mobile-first TikTok creator showcase for Sahil Bhatti (@muhammadsahil5834 / Muhammad Sahil). Explore his portraits, everyday moments, desi humor, latest TikTok clips, and play or install featured games." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Glossy Dual-Neon Viewport Border (Blue/Cyan + Red/Pink) -->
+  <div class="neon-screen-frame" aria-hidden="true">
+    <div class="neon-border-spin"></div>
+    <div class="neon-edge-glow neon-edge-left"></div>
+    <div class="neon-edge-glow neon-edge-right"></div>
+    <div class="neon-gloss-sheen"></div>
+  </div>
+
+  <!-- Global Dim Cinematic Background Video (optimized from 14.5MB GIF to ~592KB MP4) -->
+  <div class="global-gif-backdrop" id="globalGifBackdrop" aria-hidden="true">
+    <video
+      src="assets/bg-loop.mp4"
+      poster="assets/bg-poster.jpg"
+      class="gif-layer-video"
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="metadata"
+    ></video>
+    <div class="hero-color-grade"></div>
+    <canvas id="heroParticles" class="hero-particles"></canvas>
+    <div class="hero-vignette"></div>
+  </div>
+
+  <!-- Cinematic Transition Wipe Flash -->
+  <div class="slide-wipe" id="slideWipe" aria-hidden="true"></div>
+
+  <!-- Minimal Top Header (TikTok-inspired) -->
+  <header class="top-bar" role="banner">
+    <button type="button" class="brand-mark" data-slide-target="0" aria-label="Sahil Bhatti Home">
+      <span class="tiktok-glyph" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07Z"/>
+        </svg>
+      </span>
+      <span class="brand-text">Sahil<span class="brand-accent">Bhatti</span></span>
+    </button>
+
+    <nav class="top-tabs" aria-label="Quick sections">
+      <button type="button" class="top-tab is-active" data-slide-target="0">For You</button>
+      <button type="button" class="top-tab" data-slide-target="1">Games</button>
+      <button type="button" class="top-tab" data-slide-target="2">About</button>
+      <button type="button" class="top-tab" data-slide-target="3">Clips</button>
+      <button type="button" class="top-tab" data-slide-target="4">Vibes</button>
+      <button type="button" class="top-tab" data-slide-target="5">Connect</button>
+      <button type="button" class="top-tab top-tab-cta" data-slide-target="6">Want's YOUR Own</button>
+    </nav>
+
+    <div class="top-actions">
+      <a class="btn-lang-switch" href="../Urdu/index.html" lang="ur" dir="rtl" aria-label="Switch to Urdu version">اردو</a>
+      <span class="slide-counter-pill" id="slideCounterPill" aria-live="polite">01 / 07</span>
+      <a class="btn-follow-mini" href="https://www.tiktok.com/@muhammadsahil5834" target="_blank" rel="noopener noreferrer">
+        <span>Follow</span>
+      </a>
+    </div>
+
+    <!-- Thin neon slide progress bar -->
+    <div class="top-progress-track" aria-hidden="true">
+      <div class="top-progress-fill" id="topProgressFill"></div>
+    </div>
+  </header>
+
+  <!-- Right-side Slide Progress Dots (Desktop + Tablet) -->
+  <aside class="slide-dots" aria-label="Slide navigation">
+    <button type="button" class="slide-dot is-active" data-slide-target="0" aria-label="Go to Home slide" title="Home"></button>
+    <button type="button" class="slide-dot" data-slide-target="1" aria-label="Go to Games slide" title="Games"></button>
+    <button type="button" class="slide-dot" data-slide-target="2" aria-label="Go to About slide" title="About"></button>
+    <button type="button" class="slide-dot" data-slide-target="3" aria-label="Go to Clips slide" title="Clips"></button>
+    <button type="button" class="slide-dot" data-slide-target="4" aria-label="Go to Vibes slide" title="Vibes"></button>
+    <button type="button" class="slide-dot" data-slide-target="5" aria-label="Go to Connect slide" title="Connect"></button>
+    <button type="button" class="slide-dot" data-slide-target="6" aria-label="Go to Want's YOUR Own slide" title="Want's YOUR Own"></button>
+  </aside>
+
+  <!-- Right-side Floating TikTok Action Rail -->
+  <aside class="tiktok-rail" aria-label="Creator quick actions">
+    <button type="button" class="rail-avatar-btn" data-slide-target="2" aria-label="View Sahil Bhatti profile">
+      <img src="assets/sahil-bhatti.jpg" alt="Sahil Bhatti" class="rail-avatar" />
+      <span class="rail-plus" aria-hidden="true">+</span>
+    </button>
+
+    <button type="button" class="rail-action" id="btnLike" aria-pressed="false" aria-label="Like profile">
+      <span class="rail-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </span>
+      <span class="rail-count" id="likeCount">30</span>
+    </button>
+
+    <button type="button" class="rail-action" id="btnComments" aria-label="Open fan comments">
+      <span class="rail-icon">
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor">
+          <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 11H6v-2h12v2zm0-3H6V8h12v2z"/>
+        </svg>
+      </span>
+      <span class="rail-count" id="commentCount">3</span>
+    </button>
+
+    <button type="button" class="rail-action" id="btnBookmark" aria-pressed="false" aria-label="Bookmark creator">
+      <span class="rail-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+          <path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2z"/>
+        </svg>
+      </span>
+      <span class="rail-count" id="bookmarkLabel">Save</span>
+    </button>
+
+    <button type="button" class="rail-action" id="btnShare" aria-label="Share TikTok profile">
+      <span class="rail-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+          <path d="M14 9V5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11z"/>
+        </svg>
+      </span>
+      <span class="rail-count">Share</span>
+    </button>
+
+    <button type="button" class="rail-disc" id="btnDiscToggle" aria-label="Toggle spinning sound vibe" title="Toggle animation pulse">
+      <span class="disc-inner">
+        <img src="assets/sahil-bhatti.jpg" alt="" />
+      </span>
+    </button>
+  </aside>
+
+  <!-- Main Interactive Deck Slider (3D Smooth Horizontal Card-Slide Transitions) -->
+  <main class="slides-deck" id="slidesDeck" data-active-slide="0">
+
+    <!-- ==================== SLIDE 1: CINEMATIC HERO ==================== -->
+    <section class="slide slide-hero is-active" id="slide-home" data-slide-index="0" aria-label="Home — Cinematic Hero">
+      <div class="slide-inner hero-content">
+        <div class="live-chip stagger-item" style="--stagger: 1">
+          <span class="live-dot"></span>
+          <span>CINEMATIC REEL</span>
+        </div>
+
+        <div class="hero-eyebrow stagger-item" style="--stagger: 2">
+          <span class="handle-badge">@muhammadsahil5834</span>
+          <span class="region-badge">TikTok Creator • Pakistan</span>
+        </div>
+
+        <h1 class="hero-title glitch-text stagger-item" data-text="Sahil Bhatti" style="--stagger: 3">
+          Sahil Bhatti
+        </h1>
+
+        <p class="hero-bio stagger-item" style="--stagger: 4">
+          “Love ❤️ is beautiful 😍 kaky”
+        </p>
+
+        <p class="hero-subtitle stagger-item" style="--stagger: 5">
+          Known on TikTok as <strong>Muhammad Sahil</strong> — blending classic Pakistani portrait style, everyday local stories, vintage nostalgia, and relatable Urdu humor.
+        </p>
+
+        <!-- Verified Live TikTok Stats Strip -->
+        <div class="stats-strip stagger-item" style="--stagger: 6" aria-label="Verified TikTok profile statistics">
+          <div class="stat-box">
+            <span class="stat-value">105</span>
+            <span class="stat-label">Following</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-box">
+            <span class="stat-value">13</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-box">
+            <span class="stat-value" id="heroLikesStat">30</span>
+            <span class="stat-label">Likes</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-box">
+            <span class="stat-value">8</span>
+            <span class="stat-label">Videos</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-row stagger-item" style="--stagger: 7">
+          <a href="https://www.tiktok.com/@muhammadsahil5834" target="_blank" rel="noopener noreferrer" class="btn-primary-neon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07Z"/>
+            </svg>
+            <span>Open TikTok Profile</span>
+          </a>
+          <button type="button" class="btn-glass-neon" data-slide-target="1">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="6" width="20" height="12" rx="4"/>
+              <path d="M8 12h4M10 10v4M16 11h.01M18 13h.01"/>
+            </svg>
+            <span>Play &amp; Install Games</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: GAMES ARCADE & APK INSTALLS ==================== -->
+    <section class="slide slide-games" id="slide-games" data-slide-index="1" aria-label="Game Section — Play in Browser and Install APKs">
+      <div class="slide-inner games-layout">
+        <div class="games-header stagger-item" style="--stagger: 1">
+          <div>
+            <div class="section-kicker">
+              <span class="kicker-bar"></span>
+              <span>ARCADE &amp; DOWNLOADS</span>
+            </div>
+            <h2 class="section-heading">Play &amp; <span class="neon-cyan-text">Install</span> <span class="neon-red-text">Games</span></h2>
+            <p class="games-subtitle">
+              Jump straight into browser classics and multiplayer shooters, or download Android APKs directly from Google Drive.
+            </p>
+          </div>
+          <div class="games-summary-pills" aria-label="Game counts">
+            <span class="games-pill games-pill-cyan">5 Browser Games</span>
+            <span class="games-pill games-pill-red">2 Android APKs</span>
+          </div>
+        </div>
+
+        <!-- Interactive Game Category Filters -->
+        <div class="filter-row stagger-item" style="--stagger: 2" role="tablist" aria-label="Filter games">
+          <button type="button" class="filter-chip game-filter-chip is-active" data-game-filter="all" role="tab" aria-selected="true">All Games (7)</button>
+          <button type="button" class="filter-chip game-filter-chip" data-game-filter="browser" role="tab" aria-selected="false">Play in Browser (5)</button>
+          <button type="button" class="filter-chip game-filter-chip" data-game-filter="install" role="tab" aria-selected="false">Install APK (2)</button>
+        </div>
+
+        <!-- Responsive Game Cards Grid -->
+        <div class="games-grid stagger-item" style="--stagger: 3" id="gamesGrid" aria-label="Available games">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Compact APK Install Tip Strip -->
+        <div class="install-guide stagger-item" style="--stagger: 4" aria-label="How to install Android APK games">
+          <div class="install-guide-title">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4"/>
+              <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+            </svg>
+            <span>Quick APK Install</span>
+          </div>
+          <div class="install-steps">
+            <span><strong>1.</strong> Tap <em>Install APK</em> to download</span>
+            <span><strong>2.</strong> Allow <em>Install unknown apps</em> if prompted</span>
+            <span><strong>3.</strong> Open the file &amp; tap <em>Install</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: ABOUT SAHIL + ANIMATED PORTRAIT ==================== -->
+    <section class="slide slide-about" id="slide-about" data-slide-index="2" aria-label="About Sahil Bhatti">
+      <div class="slide-inner about-grid">
+        <!-- Animated Portrait Showcase -->
+        <div class="portrait-stage stagger-item" style="--stagger: 1">
+          <div class="portrait-aura" aria-hidden="true"></div>
+          <div class="portrait-card" id="portraitCard">
+            <div class="portrait-neon-ring" aria-hidden="true"></div>
+            <div class="portrait-img-wrap">
+              <img
+                src="assets/sahil-bhatti.jpg"
+                alt="Sahil Bhatti wearing a blush shalwar kameez and glasses, smiling on an ornate sofa"
+                class="portrait-img"
+              />
+              <div class="portrait-gloss" aria-hidden="true"></div>
+              <div class="portrait-bottom-tag">
+                <span class="tag-name">Sahil Bhatti</span>
+                <span class="tag-handle">@muhammadsahil5834</span>
+              </div>
+            </div>
+          </div>
+          <div class="portrait-float-chip chip-cyan">
+            <span>74 views</span> top clip
+          </div>
+          <div class="portrait-float-chip chip-red">
+            <span>192</span> recent views
+          </div>
+        </div>
+
+        <!-- Detailed Profile Write-Up -->
+        <div class="about-copy stagger-item" style="--stagger: 2">
+          <div class="section-kicker">
+            <span class="kicker-bar"></span>
+            <span>CREATOR PROFILE</span>
+          </div>
+          <h2 class="section-heading">
+            Meet <span class="neon-cyan-text">Sahil</span> <span class="neon-red-text">Bhatti</span>
+          </h2>
+
+          <p class="about-lead">
+            On TikTok as <strong>Muhammad Sahil</strong> (<code>@muhammadsahil5834</code>), Sahil brings an approachable, authentic slice of Pakistani life to short-form video. Greeting visitors with his warm bio — <em>“Love ❤️ is beautiful 😍 kaky”</em> — his feed moves effortlessly between polished portraits, neighborhood charm, and classic desi wit.
+          </p>
+
+          <p class="about-detail">
+            Whether dressed in a traditional blush shalwar kameez for relaxed lounge portraits or stepping out in a sharp black suit and tie, Sahil leans into natural charisma and understated humor. His curated timeline also celebrates cultural nostalgia — from a throwback clip of the legendary Noor Jehan to viral Urdu jokes and local general-store snapshots.
+          </p>
+
+          <div class="info-pill-grid">
+            <div class="info-card">
+              <span class="info-label">TikTok Name</span>
+              <strong class="info-value">Muhammad Sahil</strong>
+            </div>
+            <div class="info-card">
+              <span class="info-label">Handle</span>
+              <strong class="info-value">@muhammadsahil5834</strong>
+            </div>
+            <div class="info-card">
+              <span class="info-label">Region &amp; Culture</span>
+              <strong class="info-value">Pakistan • Urdu / EN</strong>
+            </div>
+            <div class="info-card">
+              <span class="info-label">Signature Look</span>
+              <strong class="info-value">Classic Glasses &amp; Style</strong>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="https://www.tiktok.com/@muhammadsahil5834" target="_blank" rel="noopener noreferrer" class="btn-primary-neon btn-compact">
+              Visit @muhammadsahil5834
+            </a>
+            <button type="button" class="btn-glass-neon btn-compact" data-slide-target="3">
+              Browse 8 TikTok Clips →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: SLIDING TIKTOK FEED CAROUSEL ==================== -->
+    <section class="slide slide-clips" id="slide-clips" data-slide-index="3" aria-label="TikTok Clips Sliding Reel">
+      <div class="slide-inner clips-layout">
+        <div class="clips-header stagger-item" style="--stagger: 1">
+          <div>
+            <div class="section-kicker">
+              <span class="kicker-bar"></span>
+              <span>LATEST ON TIKTOK</span>
+            </div>
+            <h2 class="section-heading">Sliding <span class="neon-cyan-text">Video</span> <span class="neon-red-text">Reel</span></h2>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-arrow" id="carouselPrev" aria-label="Previous video card">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button type="button" class="carousel-arrow" id="carouselNext" aria-label="Next video card">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="filter-row stagger-item" style="--stagger: 2" role="tablist" aria-label="Filter TikTok clips by category">
+          <button type="button" class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All (8)</button>
+          <button type="button" class="filter-chip" data-filter="portraits" role="tab" aria-selected="false">Portraits (3)</button>
+          <button type="button" class="filter-chip" data-filter="local" role="tab" aria-selected="false">Local Life (2)</button>
+          <button type="button" class="filter-chip" data-filter="classic" role="tab" aria-selected="false">Humor &amp; Classic (3)</button>
+        </div>
+
+        <!-- Horizontal Sliding Reel -->
+        <div class="reel-track stagger-item" style="--stagger: 3" id="reelTrack" tabindex="0" aria-label="Swipeable TikTok video cards">
+          <!-- Populated dynamically by script.js with all 8 real verified videos -->
+        </div>
+
+        <div class="reel-footer stagger-item" style="--stagger: 4">
+          <div class="reel-progress-bar" aria-hidden="true">
+            <div class="reel-progress-fill" id="reelProgressFill"></div>
+          </div>
+          <span class="reel-hint">Swipe reel cards or use arrows • Tap any clip to open on TikTok</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: CONTENT VIBES & SOUND CREDITS ==================== -->
+    <section class="slide slide-vibes" id="slide-vibes" data-slide-index="4" aria-label="Content Vibes and Sounds">
+      <div class="slide-inner vibes-layout">
+        <div class="stagger-item" style="--stagger: 1">
+          <div class="section-kicker">
+            <span class="kicker-bar"></span>
+            <span>DEFINING CHARACTER</span>
+          </div>
+          <h2 class="section-heading">Creator <span class="neon-red-text">Vibes</span> &amp; <span class="neon-cyan-text">Audio</span></h2>
+          <p class="vibes-subtitle">
+            Three distinct moods define Sahil Bhatti’s presence on TikTok — captured directly from his latest 8 public posts.
+          </p>
+        </div>
+
+        <div class="pillars-grid stagger-item" style="--stagger: 2">
+          <article class="pillar-card pillar-cyan">
+            <div class="pillar-icon" aria-hidden="true">01</div>
+            <h3>Signature Portraits &amp; Style</h3>
+            <p>
+              Relaxed traditional blush shalwar kameez portraits, a formal outdoor black suit look, and heart-filled photo edits — led by his highest-viewed clip at <strong>74 views</strong>.
+            </p>
+            <span class="pillar-meta">3 clips • 101 views</span>
+          </article>
+
+          <article class="pillar-card pillar-red">
+            <div class="pillar-icon" aria-hidden="true">02</div>
+            <h3>Everyday Local Life</h3>
+            <p>
+              Grounded shots inside a stocked neighborhood general store, including an engaging Urdu prompt asking viewers: <span class="urdu-inline" lang="ur">آپ کس دن کی چھٹی کرتے ہیں</span> (“Which day do you take off?”).
+            </p>
+            <span class="pillar-meta">2 clips • 71 views</span>
+          </article>
+
+          <article class="pillar-card pillar-dual">
+            <div class="pillar-icon" aria-hidden="true">03</div>
+            <h3>Desi Humor &amp; Nostalgia</h3>
+            <p>
+              Playful Urdu logic memes (<span class="urdu-inline" lang="ur">فون خراب = بچے کی غلطی</span>), vintage monochrome portraits, and a classic throwback moment celebrating Noor Jehan.
+            </p>
+            <span class="pillar-meta">3 clips • 20 views</span>
+          </article>
+        </div>
+
+        <!-- Original Sounds Strip -->
+        <div class="sounds-panel stagger-item" style="--stagger: 3">
+          <div class="sounds-header">
+            <span class="sound-eq" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </span>
+            <h3>Sounds Featured on His Page</h3>
+          </div>
+          <div class="sounds-marquee" aria-label="Original sound credits">
+            <span class="sound-pill">♪ Muhammad Sahil’s original sound</span>
+            <span class="sound-pill">♪ saima sheikh 😊’s original sound</span>
+            <span class="sound-pill">♪ Ch UXair BhaTTi👑’s original sound</span>
+            <span class="sound-pill">♪ Ansari 😎😎😎😎’s original sound</span>
+            <span class="sound-pill">♪ Noor jahanofficial throwback</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: CONNECT & FAN LINK HUB ==================== -->
+    <section class="slide slide-connect" id="slide-connect" data-slide-index="5" aria-label="Connect with Sahil Bhatti">
+      <div class="slide-inner connect-layout">
+        <div class="connect-card stagger-item" style="--stagger: 1">
+          <div class="connect-avatar-wrap">
+            <img src="assets/sahil-bhatti.jpg" alt="Sahil Bhatti" class="connect-avatar" />
+            <span class="connect-ring" aria-hidden="true"></span>
+          </div>
+
+          <h2 class="section-heading">Connect With <span class="neon-cyan-text">Sahil Bhatti</span></h2>
+          <p class="connect-handle">@muhammadsahil5834 • Muhammad Sahil</p>
+          <p class="connect-bio">“Love ❤️ is beautiful 😍 kaky”</p>
+
+          <div class="link-hub">
+            <a href="https://www.tiktok.com/@muhammadsahil5834" target="_blank" rel="noopener noreferrer" class="hub-link hub-link-primary">
+              <span class="hub-link-left">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07Z"/>
+                </svg>
+                <span>Official TikTok Profile</span>
+              </span>
+              <span class="hub-arrow">↗</span>
+            </a>
+
+            <a href="https://vm.tiktok.com/ZS95MRS9FH93e-cAdwL/" target="_blank" rel="noopener noreferrer" class="hub-link">
+              <span class="hub-link-left">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span>TikTok Short Share Link</span>
+              </span>
+              <span class="hub-arrow">↗</span>
+            </a>
+
+            <button type="button" class="hub-link" id="btnCopyHandle">
+              <span class="hub-link-left">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>Copy Handle (@muhammadsahil5834)</span>
+              </span>
+              <span class="hub-arrow">Copy</span>
+            </button>
+
+            <button type="button" class="hub-link" id="btnCopyLink">
+              <span class="hub-link-left">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"/>
+                  <circle cx="6" cy="12" r="3"/>
+                  <circle cx="18" cy="19" r="3"/>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+                <span>Copy Profile Share URL</span>
+              </span>
+              <span class="hub-arrow">Copy</span>
+            </button>
+          </div>
+
+          <form class="fan-note-form" id="fanNoteForm">
+            <label for="fanNoteInput" class="sr-only">Leave a shoutout for Sahil Bhatti</label>
+            <input
+              type="text"
+              id="fanNoteInput"
+              placeholder="Write a quick fan shoutout..."
+              maxlength="120"
+              autocomplete="off"
+            />
+            <button type="submit" class="btn-send-note">Post</button>
+          </form>
+
+          <footer class="site-footer">
+            <span>Stats synced from public TikTok profile • @muhammadsahil5834</span>
+            <span>Sahil Bhatti Creator Showcase</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: WANT'S YOUR OWN ==================== -->
+    <section class="slide slide-own" id="slide-own" data-slide-index="6" aria-label="Want's YOUR Own — Custom Website Contact">
+      <div class="slide-inner own-layout">
+        <div class="own-header stagger-item" style="--stagger: 1">
+          <div class="section-kicker">
+            <span class="kicker-bar"></span>
+            <span>CUSTOM WEB DESIGN &amp; DEVELOPMENT</span>
+          </div>
+          <h2 class="section-heading">Want's <span class="neon-cyan-text">YOUR</span> <span class="neon-red-text">Own</span>?</h2>
+          <p class="own-subtitle">
+            Stand out online with a sleek, mobile-first website just like this one — built for creators, gamers, brands, and small businesses.
+          </p>
+        </div>
+
+        <div class="own-grid stagger-item" style="--stagger: 2">
+          <!-- Value Proposition Cards -->
+          <div class="own-features">
+            <article class="own-feature-card">
+              <div class="own-feat-icon own-icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.5 5.8 21 7 14 2 9.3 9 8.5 12 2"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Signature Animated Style</h3>
+                <p>Custom neon borders, cinematic animated backgrounds, glass cards, and smooth 3D slide transitions tailored to your brand.</p>
+              </div>
+            </article>
+
+            <article class="own-feature-card">
+              <div class="own-feat-icon own-icon-red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="6" y="2" width="12" height="20" rx="3"/>
+                  <line x1="12" y1="18" x2="12.01" y2="18"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Mobile-First &amp; Responsive</h3>
+                <p>Designed to feel like a native app on Android and iPhone while looking bold and balanced on desktop screens.</p>
+              </div>
+            </article>
+
+            <article class="own-feature-card">
+              <div class="own-feat-icon own-icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="6" width="20" height="12" rx="4"/>
+                  <path d="M8 12h4M10 10v4M16 11h.01M18 13h.01"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Games, Reels &amp; Link Hubs</h3>
+                <p>Bundle your TikTok clips, social links, playable browser games, and direct APK downloads into one shareable site.</p>
+              </div>
+            </article>
+
+            <article class="own-feature-card">
+              <div class="own-feat-icon own-icon-red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Fast Launch &amp; Direct Support</h3>
+                <p>Chat directly on WhatsApp to plan your design, share your links or photos, and get your website ready quickly.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- WhatsApp Contact Card (Exact number masked for privacy) -->
+          <div class="own-contact-card">
+            <div class="own-status-chip">
+              <span class="live-dot own-wa-dot"></span>
+              <span>Available for Custom Websites</span>
+            </div>
+
+            <h3>Let’s Build Your Website</h3>
+            <p class="own-contact-copy">
+              Send your name, social link, or idea directly on WhatsApp. For privacy, the full number is hidden here — tap below to start chatting.
+            </p>
+
+            <div class="wa-masked-box" aria-label="WhatsApp contact number (partially hidden)">
+              <span class="wa-masked-label">WhatsApp</span>
+              <strong class="wa-masked-number">+92 320 •••••07</strong>
+              <span class="wa-privacy-tag">Hidden for privacy</span>
+            </div>
+
+            <form class="own-inquiry-form" id="ownInquiryForm">
+              <label for="ownClientName" class="sr-only">Your name</label>
+              <input type="text" id="ownClientName" placeholder="Your name (optional)" maxlength="60" autocomplete="name" />
+              <label for="ownProjectIdea" class="sr-only">What kind of website do you want?</label>
+              <input type="text" id="ownProjectIdea" placeholder="e.g. TikTok showcase, store, gaming hub..." maxlength="140" autocomplete="off" />
+              <button type="submit" class="btn-whatsapp-cta" id="btnWhatsappOpen">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+                <span>Message on WhatsApp</span>
+              </button>
+            </form>
+
+            <div class="own-perks">
+              <span>✓ Custom branding</span>
+              <span>✓ Zero coding needed</span>
+              <span>✓ Fast turnaround</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile-First Bottom TikTok Navigation Bar -->
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <button type="button" class="bnav-item is-active" data-slide-target="0">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+        <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/>
+      </svg>
+      <span>Home</span>
+    </button>
+    <button type="button" class="bnav-item" data-slide-target="1">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="4"/>
+        <path d="M8 12h4M10 10v4M16 11h.01M18 13h.01"/>
+      </svg>
+      <span>Games</span>
+    </button>
+    <button type="button" class="bnav-item" data-slide-target="2">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+        <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-4.42 0-8 2-8 4.5V20h16v-1.5c0-2.5-3.58-4.5-8-4.5z"/>
+      </svg>
+      <span>About</span>
+    </button>
+    <button type="button" class="bnav-item bnav-center" data-slide-target="3" aria-label="Clips">
+      <span class="bnav-tiktok-btn">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </span>
+    </button>
+    <button type="button" class="bnav-item" data-slide-target="4">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+        <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/>
+      </svg>
+      <span>Vibes</span>
+    </button>
+    <button type="button" class="bnav-item" data-slide-target="5">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+      </svg>
+      <span>Connect</span>
+    </button>
+    <button type="button" class="bnav-item bnav-own" data-slide-target="6" aria-label="Want's YOUR Own">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"/>
+      </svg>
+      <span>Own</span>
+    </button>
+  </nav>
+
+  <!-- Slide-Up TikTok Comments Drawer -->
+  <div class="drawer-backdrop" id="commentsDrawer" hidden aria-modal="true" role="dialog" aria-label="Fan Comments">
+    <div class="drawer-sheet">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <h3><span id="drawerCommentCount">3</span> fan notes</h3>
+        <button type="button" class="drawer-close" id="closeComments" aria-label="Close comments">&times;</button>
+      </div>
+      <ul class="comment-list" id="commentList"></ul>
+      <form class="drawer-form" id="drawerCommentForm">
+        <input type="text" id="drawerCommentInput" placeholder="Add a comment (saved locally)..." maxlength="140" autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Full-Featured In-Browser Game Player Modal -->
+  <div class="game-modal-backdrop" id="gameModal" hidden aria-modal="true" role="dialog" aria-labelledby="gameModalTitle">
+    <div class="game-modal-shell" id="gameModalShell">
+      <div class="game-modal-bar">
+        <div class="game-modal-meta">
+          <span class="game-modal-dot" aria-hidden="true"></span>
+          <h3 id="gameModalTitle">Game Player</h3>
+          <span class="game-modal-badge" id="gameModalBadge">Browser</span>
+        </div>
+        <div class="game-modal-actions">
+          <button type="button" class="game-bar-btn" id="gameReloadBtn" title="Reload game">↻ Reload</button>
+          <button type="button" class="game-bar-btn" id="gameFullscreenBtn" title="Toggle fullscreen">⛶ Fullscreen</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="game-bar-btn game-bar-external" id="gameExternalLink">Open New Tab ↗</a>
+          <button type="button" class="game-modal-close" id="gameModalClose" aria-label="Close game player">&times;</button>
+        </div>
+      </div>
+      <div class="game-modal-stage">
+        <div class="game-iframe-notice" id="gameIframeNotice">
+          <span>If the game doesn’t load inside this box (some sites block embedding or need a full window), use <strong>Open New Tab ↗</strong> above.</span>
+        </div>
+        <iframe
+          id="gameIframe"
+          title="Browser Game Player"
+          allow="fullscreen; gamepad; autoplay; clipboard-read; clipboard-write; accelerometer; gyroscope"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Burst Container for Like Particles -->
+  <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
